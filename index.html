@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flashcard Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Flashcard Quiz</h1>
+      <p id="counter" class="counter">Card 0 of 0</p>
+    </header>
+
+    <!-- Flashcard -->
+    <section id="card" class="card" aria-live="polite">
+      <span id="cardSide" class="side-label">Question</span>
+      <p id="cardText" class="card-text"></p>
+    </section>
+
+    <button id="showBtn" class="btn primary wide">Show Answer</button>
+
+    <!-- Navigation -->
+    <div class="row">
+      <button id="prevBtn" class="btn">&larr; Previous</button>
+      <button id="nextBtn" class="btn">Next &rarr;</button>
+    </div>
+
+    <!-- Card management -->
+    <div class="row">
+      <button id="addBtn" class="btn success">+ Add</button>
+      <button id="editBtn" class="btn warn">Edit</button>
+      <button id="deleteBtn" class="btn danger">Delete</button>
+    </div>
+  </main>
+
+  <!-- Add / Edit dialog -->
+  <dialog id="editor">
+    <form method="dialog" id="editorForm">
+      <h2 id="editorTitle">Add Flashcard</h2>
+      <label for="qInput">Question (front)</label>
+      <textarea id="qInput" rows="3" required></textarea>
+      <label for="aInput">Answer (back)</label>
+      <textarea id="aInput" rows="3" required></textarea>
+      <div class="row">
+        <button type="button" id="cancelBtn" class="btn">Cancel</button>
+        <button type="submit" class="btn primary">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
